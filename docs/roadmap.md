@@ -12,8 +12,8 @@ Each milestone will include defined objectives, implementation tasks and complet
 
 | Milestone | Description | Status |
 |---|---|---|
-| M0 | Project Foundations | In Progress |
-| M1 | Webcam Capture | Planned |
+| M0 | Project Foundations | Complete |
+| M1 | Webcam Capture | In Progress |
 | M2 | Hand Tracking | Planned |
 | M3 | Gesture Recognition Engine | Planned |
 | M4 | Reliable Gesture Events | Planned |
@@ -42,11 +42,11 @@ Each milestone will include defined objectives, implementation tasks and complet
 - [x] Document system requirements.
 - [x] Document system architecture.
 - [x] Establish the development roadmap.
-- [ ] Record initial architecture decisions.
-- [ ] Select a project licence.
-- [ ] Verify the final application baseline.
-- [ ] Create initial Git commits.
-- [ ] Push and verify the repository on GitHub.
+- [x] Record initial architecture decisions.
+- [x] Select a project licence.
+- [x] Verify the final application baseline.
+- [x] Create initial Git commits.
+- [x] Push and verify the repository on GitHub.
 
 #### Completion Criteria
 

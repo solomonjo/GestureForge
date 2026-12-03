@@ -12,9 +12,16 @@ GestureForge emphasises modular architecture, maintainability, real-time process
 
 ## Project Status
 
-**In active development — Milestone 0: Project Foundations**
+**In active development — Milestone 1: Webcam Capture**
 
-The initial development environment and system architecture have been established. Core hand-tracking and gesture-recognition functionality will be implemented incrementally.
+Milestone 0 (Project Foundations) is complete.
+
+The development environment, initial system architecture,
+project documentation and version control workflow have
+been established.
+
+The next milestone focuses on reliable webcam capture
+and camera lifecycle management.
 
 ## Planned Features
 
