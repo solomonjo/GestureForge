@@ -66,8 +66,8 @@ Each milestone will include defined objectives, implementation tasks and complet
 
 #### Tasks
 
-- [ ] Create a camera-management service.
-- [ ] Request webcam access using the browser MediaDevices API.
+- [x] Create a camera-management service.
+- [x] Request webcam access using the browser MediaDevices API.
 - [ ] Display the live video stream.
 - [ ] Implement camera start and stop controls.
 - [ ] Represent camera lifecycle states.
