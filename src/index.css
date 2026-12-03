@@ -1,0 +1,21 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #e2e8f0;
+  background-color: #0f172a;
+
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-accent: #2dd4bf;
+  --color-text: #e2e8f0;
+  --color-muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}

@@ -1,0 +1,25 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  gap: 12px;
+}
+
+.container h1 {
+  color: var(--color-accent);
+  font-size: 3rem;
+  margin: 0;
+}
+
+.container p {
+  color: var(--color-muted);
+  margin: 0;
+}
+
+.status {
+  font-size: 0.875rem;
+}
