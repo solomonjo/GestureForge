@@ -23,3 +23,15 @@
 .status {
   font-size: 0.875rem;
 }
+
+.webcam-display {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  margin: 2rem auto 0;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background-color: #020617;
+}
